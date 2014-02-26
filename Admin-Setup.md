@@ -14,6 +14,12 @@ The username and password for an admin account on your site. This should be an a
 **Username Prefix**  
 This string will be prefixed to all usernames created by this module.
 
+### Meeting Types  
+**Meeting Center** and **Training Center**  
+* These are WebEx meeting types supported by this module at this time.  
+* For each type, you can select if it is "Available" (you have a license for it in WebEx, and you want to be able to use it from Moodle), and if you want it to be "Available to all users".  
+* Types that are "Available", but not "Available to all users" will only be selectable by people with the mod/webexactivity:allavailabletypes permission.
+
 ### Meeting Settings
 **Meeting grade period**  
 The number of minutes after the start time plus duration after which the meeting will be considered complete.
