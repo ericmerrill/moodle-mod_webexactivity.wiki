@@ -1,0 +1,1 @@
+Once you have [[installed|Installation]] the plugin, you will be prompted to enter some administrative information. If you skipped this step, you need to go back to the setting page, it can be found in the Administration block, and going to `Site administration > Plugins > Activity Modules > WebEx Activity > WebEx Activity settings`
