@@ -13,4 +13,4 @@ As specified in GNU GPL v3, this software is provided as is, without any warrant
 * [[Change Log|Change-Log]]
 
 **Users**  
-* [[Users Guide|Users-guide]]
+* [[Users Guide|Users-Guide]]
