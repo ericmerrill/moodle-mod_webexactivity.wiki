@@ -8,5 +8,7 @@ As specified in GNU GPL v3, this software is provided as is, without any warrant
 * [[Requirements]]
 * [[Limitations and Bugs|Limitations-and-Bugs]]
 * [[Installation]]
-    * [[Administration Setup|Admin-Setup]]
+* [[Administration Setup|Admin-Setup]]
 * [[Change Log|Change-Log]]
+
+* [[Users Guide|User-guide]]
