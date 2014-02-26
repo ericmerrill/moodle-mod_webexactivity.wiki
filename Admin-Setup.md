@@ -22,5 +22,5 @@ The number of minutes after the start time plus duration after which the meeting
 **Recording trash time**  
 Number of hours a recording will be held before being deleted permanently.
 
-**Manage all WebEx recordings**
+**Manage all WebEx recordings**  
 When checked, all recordings on your WebEx site will be included on the [[Manage Recordings]] page. Otherwise, only recordings associated with a meeting in this Moodle install will be included.
