@@ -14,3 +14,5 @@ As specified in GNU GPL v3, this software is provided as is, without any warrant
 
 **Manual**  
 * [[Manual]]
+    * [[Users|Manual#User]]
+    * [[Admin|Manual#Admin]]
