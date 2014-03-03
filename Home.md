@@ -12,5 +12,5 @@ As specified in GNU GPL v3, this software is provided as is, without any warrant
 * [[Administration Setup|Admin-Setup]]
 * [[Change Log|Change-Log]]
 
-**Users**  
-* [[Users Guide|Users-Guide]]
+**Manual**  
+* [[Manual]]
