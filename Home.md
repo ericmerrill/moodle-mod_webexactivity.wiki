@@ -1,4 +1,4 @@
-# WebEx Activity for Moodle
+# WebEx Meeting activity for Moodle
 
 This is an activity plugin for Moodle which integrates with Cisco WebEx.
 
