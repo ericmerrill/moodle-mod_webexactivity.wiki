@@ -1,2 +1,6 @@
+### Release 0.1.1 Beta
+* Name changed to WebEx Meeting.
+* Fixed errors when hosting a Meeting Center meeting created by a different user.
+
 ### Release 0.1.0 Beta
 * Initial release - please see [Limitations and Bugs] (https://github.com/merrill-oakland/mod_webexactivity/wiki/Limitations-and-Bugs)
