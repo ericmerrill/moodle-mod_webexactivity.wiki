@@ -1,3 +1,6 @@
+### Release 0.1.2 Beta
+* Fix errors when editing or deleting a meeting created by a different user.
+
 ### Release 0.1.1 Beta
 * Name changed to WebEx Meeting.
 * Fixed errors when hosting a Meeting Center meeting created by a different user.
