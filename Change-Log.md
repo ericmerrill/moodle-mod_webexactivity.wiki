@@ -1,4 +1,4 @@
-### Release 0.1.3 Beta
+### Release 0.1.4/0.1.3 Beta
 * Fix permission error when trying to retrieve external meeting link.
 * Fix permissions when deleting recordings from WebEx.
 
