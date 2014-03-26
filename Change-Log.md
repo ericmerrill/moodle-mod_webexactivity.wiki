@@ -1,3 +1,8 @@
+### Release 0.2.0 Beta
+* User passwords no longer need to be stored in most cases.
+* Code rearranging.
+* Typo fixes.
+
 ### Release 0.1.4/0.1.3 Beta
 * Fix permission error when trying to retrieve external meeting link.
 * Fix permissions when deleting recordings from WebEx.
