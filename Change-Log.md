@@ -1,5 +1,8 @@
 ### Release 0.2.0 Beta - Upcoming
 * User passwords no longer need to be stored in most cases.
+* Start time for new meeting defaults to now, like other activities.
+* Option to display the description on the course page.
+* In progress and starting soon meetings show up on the My Moodle page.
 * Code rearranging.
 * Typo fixes.
 
