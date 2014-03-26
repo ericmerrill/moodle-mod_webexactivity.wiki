@@ -5,6 +5,7 @@
 * In progress and starting soon meetings show up on the My Moodle page.
 * Code rearranging.
 * Typo fixes.
+* Shorten database fields that are longer than WebEx allows.
 
 ### Release 0.1.4/0.1.3 Beta
 * Fix permission error when trying to retrieve external meeting link.
