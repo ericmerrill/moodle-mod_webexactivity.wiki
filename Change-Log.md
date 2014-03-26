@@ -1,4 +1,4 @@
-### Release 0.2.0 Beta
+### Release 0.2.0 Beta - Upcoming
 * User passwords no longer need to be stored in most cases.
 * Code rearranging.
 * Typo fixes.
