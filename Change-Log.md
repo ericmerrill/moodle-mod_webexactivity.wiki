@@ -3,6 +3,8 @@
 * Start time for new meeting defaults to now, like other activities.
 * Option to display the description on the course page.
 * In progress and starting soon meetings show up on the My Moodle page.
+* Fix problem with external participant links for Meeting Center meetings.
+* Support for meeting passwords.
 * Code rearranging.
 * Typo fixes.
 * Shorten database fields that are longer than WebEx allows.
