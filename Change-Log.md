@@ -1,3 +1,11 @@
+### Release 0.2.1 Beta
+* Better handling of encoded text for descriptions.
+* Fix problem where more than 500 recordings on the WebEx server would cause them to be missing from Moodle.
+* Recordings are now loaded more incrementally from the server. With older recordings being fetched less frequently.
+* Recordings that haven't been reported by WebEx in more than a week are removed, assuming they were deleted elsewhere.
+* Meeting center meetings now have the pre-meeting join time set to 15 minutes.
+* New admin setting to select default meeting type.
+
 ### Release 0.2.0 Beta
 * User passwords no longer need to be stored in most cases.
 * Start time for new meeting defaults to now, like other activities.
@@ -23,14 +31,3 @@
 
 ### Release 0.1.0 Beta
 * Initial release - please see [Limitations and Bugs] (https://github.com/merrill-oakland/mod_webexactivity/wiki/Limitations-and-Bugs)
-
-
-
-
-### Release 0.2.1 Beta - Upcoming
-* Better handling of encoded text for descriptions.
-* Fix problem where more than 500 recordings on the WebEx server would cause them to be missing from Moodle.
-* Recordings are now loaded more incrementally from the server. With older recordings being fetched less frequently.
-* Recordings that haven't been reported by WebEx in more than a week are removed, assuming they were deleted elsewhere.
-* Meeting center meetings now have the pre-meeting join time set to 15 minutes.
-* New admin setting to select default meeting type.
