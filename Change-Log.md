@@ -8,6 +8,7 @@
 * Code rearranging.
 * Typo fixes.
 * Shorten database fields that are longer than WebEx allows.
+* Shorten recording lookback to 30 days (fixes to this coming).
 
 ### Release 0.1.4/0.1.3 Beta
 * Fix permission error when trying to retrieve external meeting link.
