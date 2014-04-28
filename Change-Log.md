@@ -32,3 +32,4 @@
 * Fix problem where more than 500 recordings on the WebEx server would cause them to be missing from Moodle.
 * Recordings are now loaded more incrementally from the server. With older recordings being fetched less frequently.
 * Recordings that haven't been reported by WebEx in more than a week are removed, assuming they were deleted elsewhere.
+* Meeting center meetings now have the pre-meeting join time set to 15 minutes.
