@@ -23,3 +23,9 @@
 
 ### Release 0.1.0 Beta
 * Initial release - please see [Limitations and Bugs] (https://github.com/merrill-oakland/mod_webexactivity/wiki/Limitations-and-Bugs)
+
+
+
+
+### Release 0.2.1 Beta - Upcoming
+* Better handling of encoded text for descriptions.
