@@ -29,3 +29,5 @@
 
 ### Release 0.2.1 Beta - Upcoming
 * Better handling of encoded text for descriptions.
+* Fix problem where more than 500 recordings on the WebEx server would cause them to be missing from Moodle.
+* Recordings are now loaded more incrementally from the server. With older recordings being fetched less frequently.
