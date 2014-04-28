@@ -1,4 +1,4 @@
-### Release 0.2.0 Beta - Upcoming
+### Release 0.2.0 Beta
 * User passwords no longer need to be stored in most cases.
 * Start time for new meeting defaults to now, like other activities.
 * Option to display the description on the course page.
