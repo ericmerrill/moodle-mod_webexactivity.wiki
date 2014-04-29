@@ -31,3 +31,8 @@
 
 ### Release 0.1.0 Beta
 * Initial release - please see [Limitations and Bugs] (https://github.com/merrill-oakland/mod_webexactivity/wiki/Limitations-and-Bugs)
+
+
+
+### Release 0.2.2 Beta - Upcoming
+* Catch any and all exceptions during cron.
