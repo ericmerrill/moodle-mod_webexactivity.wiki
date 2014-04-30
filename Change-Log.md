@@ -35,4 +35,5 @@
 
 
 ### Release 0.2.2 Beta - Upcoming
+* Fix bug introduced in 0.2.1 with PHP versions before 5.4.0.
 * Catch any and all exceptions during cron.
