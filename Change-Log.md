@@ -1,3 +1,9 @@
+### Release 0.2.2 Beta
+* Fix bug introduced in 0.2.1 with PHP versions before 5.4.0.
+* Removed need for Site ID and Partner IDs.
+* Fixed content_viewed and add_to_log debug warnings in 2.7.
+* Catch any and all exceptions during cron.
+
 ### Release 0.2.1 Beta
 * Better handling of encoded text for descriptions.
 * Fix problem where more than 500 recordings on the WebEx server would cause them to be missing from Moodle.
@@ -32,9 +38,3 @@
 ### Release 0.1.0 Beta
 * Initial release - please see [Limitations and Bugs] (https://github.com/merrill-oakland/mod_webexactivity/wiki/Limitations-and-Bugs)
 
-
-
-### Release 0.2.2 Beta - Upcoming
-* Fix bug introduced in 0.2.1 with PHP versions before 5.4.0.
-* Fixed content_viewed and add_to_log debug warnings in 2.7.
-* Catch any and all exceptions during cron.
