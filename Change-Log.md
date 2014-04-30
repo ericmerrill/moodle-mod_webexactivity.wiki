@@ -36,4 +36,5 @@
 
 ### Release 0.2.2 Beta - Upcoming
 * Fix bug introduced in 0.2.1 with PHP versions before 5.4.0.
+* Fixed content_viewed and add_to_log debug warnings in 2.7.
 * Catch any and all exceptions during cron.
