@@ -1,3 +1,6 @@
+### Release 0.2.3 Beta
+*  Fixed a bug introduced in 0.2.2 that broke the plugin on 2.6 sites.
+
 ### Release 0.2.2 Beta
 * Fix bug introduced in 0.2.1 with PHP versions before 5.4.0.
 * Removed need for Site ID and Partner IDs.
