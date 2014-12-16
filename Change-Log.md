@@ -1,8 +1,8 @@
 ### Release 0.2.4 Beta
-* Set default for defaultmeetingtype setting
-* Change recording download to be logged
-* Change recording edit icons to use edit menu
-* Add page for teachers to access direct recording links
+* Set default for defaultmeetingtype setting.
+* Change recording download to be logged.
+* Change recording edit icons to use edit menu.
+* Add page for teachers to access direct recording links.
 
 ### Release 0.2.3 Beta
 * Fixed a bug introduced in 0.2.2 that broke the plugin on 2.6 sites.
