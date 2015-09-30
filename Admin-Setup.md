@@ -5,8 +5,8 @@ Once you have [[installed|Installation]] the plugin, you will be prompted to ent
 **Site URL**  
 The url part before .webex.com for your site. So if your site url was "https://example.webex.com", you would enter "example" in this field.
 
-**Site ID** and **Partner ID**  
-These are provided by you Cisco account representative.
+**Site ID**
+Provided by you Cisco account representative.
 
 **WebEx Admin username** and **WebEx Admin password**  
 The username and password for an admin account on your site. This should be an accounted dedicated for Moodle for security reasons.
