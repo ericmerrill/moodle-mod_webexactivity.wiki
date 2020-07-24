@@ -21,7 +21,7 @@ Backup and Restore does not currently work. It will be included in the future.
 ## User Manager
 
 ## Common Errors
-### WebEx exception 000001 when creating new user
+### WebEx exception XXXXXXX when creating new user
 This error means the plugin is running into an error when trying to create a user for the meeting action you are attempting (generally creating a meeting).
 
 There are two main reasons this occurs:
